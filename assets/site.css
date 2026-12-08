@@ -296,3 +296,14 @@ details[open] summary:after{content:"–"}
 @media(max-width:1180px) and (min-width:981px){.brand-sub{display:flex}}
 @media(max-width:640px){.brand-sub{display:flex}.brand-sub span{display:none}}
 @media(max-width:980px){.topline{display:block;font-size:.56rem;letter-spacing:.08em;text-align:center}.topbar .container{flex-direction:column;gap:4px}}
+
+img{height:auto}.gallery img{height:100%}.hero-photo{height:560px}@media(max-width:980px){.hero-photo{height:420px}}
+/* mobile quick-contact bar */
+.mbar{display:none}
+@media(max-width:640px){
+.mbar{display:grid;grid-template-columns:1fr 1.5fr 1.2fr;position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--night);border-top:1px solid rgba(196,162,106,.4);box-shadow:0 -10px 30px -10px rgba(0,0,0,.5)}
+.mbar a{color:#fff;text-align:center;padding:15px 6px;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-right:1px solid rgba(255,255,255,.1)}
+.mbar a.mq{background:var(--wa)}
+.float-actions{display:none}
+body{padding-bottom:52px}
+}
